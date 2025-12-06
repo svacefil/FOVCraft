@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.Python
+.venv/
+.env
+.idea/
+.DS_Store
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+
+# Local results and plots
+results_*/
+*.png

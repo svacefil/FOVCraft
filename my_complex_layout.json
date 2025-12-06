@@ -1,0 +1,90 @@
+{
+  "description": "Sample 1-Bedroom Apartment Layout with Furniture and Windows (Upper rooms offset)",
+  "units": "meters",
+  "areas": [
+    {
+      "id": "Obyvak",
+      "group_id": "Obyvak",
+      "type": "active",
+      "shape": {
+        "type": "rectangle",
+        "coords": [0.0, 0.0, 5.0, 6.0]
+      }
+    },
+    {
+      "id": "Kuchyn",
+      "group_id": "Kuchyn",
+      "type": "active",
+      "shape": {
+        "type": "rectangle",
+        "coords": [5.0, 0.0, 4.0, 3.5]
+      }
+    },
+    {
+      "id": "Chodba",
+      "group_id": "Chodba",
+      "type": "active",
+      "shape": {
+        "type": "rectangle",
+        "coords": [5.0, 3.5, 4.0, 2.5]
+      }
+    },
+    {
+      "id": "Loznice",
+      "group_id": "Loznice",
+      "type": "active",
+      "shape": {
+        "type": "rectangle",
+        "coords": [0.0, 6.5, 5.0, 4.0]
+      }
+    },
+    {
+      "id": "Koupelna",
+      "group_id": "Koupelna",
+      "type": "active",
+      "shape": {
+        "type": "rectangle",
+        "coords": [5.0, 6.5, 2.5, 2.0]
+      }
+    },
+    {
+      "id": "Sklad",
+      "group_id": "Sklad",
+      "type": "dead",
+      "shape": {
+        "type": "rectangle",
+        "coords": [7.5, 6.5, 1.5, 2.0]
+      }
+    },
+    {
+      "id": "Sedacka",
+      "group_id": "Nabytok_Obyvak",
+      "type": "dead",
+      "shape": { "type": "rectangle", "coords": [0.5, 0.0, 3.0, 0.9] }
+    },
+    {
+      "id": "TV_stolek",
+      "group_id": "Nabytok_Obyvak",
+      "type": "dead",
+      "shape": { "type": "rectangle", "coords": [4.5, 1.0, 0.5, 2.0] }
+    },
+    {
+      "id": "Knihovna",
+      "group_id": "Nabytok_Obyvak",
+      "type": "dead",
+      "shape": { "type": "rectangle", "coords": [0.0, 5.7, 1.5, 0.3] }
+    },
+    {
+      "id": "Okno_Obyvak_1",
+      "group_id": "Okna_Obyvak",
+      "type": "dead",
+      "shape": { "type": "rectangle", "coords": [0.0, 1.0, 0.05, 3.0] }
+    },
+    {
+      "id": "Okno_Obyvak_2",
+      "group_id": "Okna_Obyvak",
+      "type": "dead",
+      "shape": { "type": "rectangle", "coords": [2.0, 5.95, 2.0, 0.05] }
+    }
+  ]
+}

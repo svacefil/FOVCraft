@@ -1,0 +1,34 @@
+instance,sensors,cost,minRel,IDs
+instance_my_large_layout,ERROR,ERROR,ERROR,"UnexpectedError: Failed in nopython mode pipeline (step: nopython frontend)
+No implementation of function Function(<built-in function array>) found for signature:
+ 
+ >>> array(UniTuple(int64 x 1932))
+ 
+There are 2 candidate implementations:
+   - Of which 2 did not match due to:
+   Overload in function 'impl_np_array': File: numba/np/arrayobj.py: Line 5432.
+     With argument(s): '(UniTuple(int64 x 1932))':
+    Rejected as the implementation raised a specific error:
+      UnsupportedError: Failed in nopython mode pipeline (step: ensure features that are in use are in a valid form)
+    Tuple 'object' length must be smaller than 1000.
+    Large tuples lead to the generation of a prohibitively large LLVM IR which causes excessive memory pressure and large compile times.
+    As an alternative, the use of a 'list' is recommended in place of a 'tuple' as lists do not suffer from this problem.
+    
+    File "".venv/lib/python3.9/site-packages/numba/np/arrayobj.py"", line 5442:
+    
+        def impl(object, dtype=None):
+        ^
+
+  raised from /Users/filip/PycharmProjects/pythonProject5/.venv/lib/python3.9/site-packages/numba/core/ir_utils.py:2054
+
+During: resolving callee type: Function(<built-in function array>)
+During: typing of call at /Users/filip/PycharmProjects/pythonProject5/main.py (434)
+
+
+File ""main.py"", line 434:
+def evaluate_individual(individual_tuple: tuple,
+    <source elided>
+    """"""
+    individual_array = np.array(individual_tuple)  # Numba needs arrays
+    ^
+"
